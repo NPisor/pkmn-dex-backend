@@ -1,0 +1,1 @@
+This backend service is for use with the AR Pokemon Pokedex application that is an ongoing project in Android.  The service provides useful APIs through its REST service for analyzing environments through OpenAI integration and accessing relevant information from the database.
